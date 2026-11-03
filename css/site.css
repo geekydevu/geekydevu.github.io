@@ -33,7 +33,7 @@ h1 { font:normal clamp(45px,5.9vw,68px)/1.04 var(--serif); letter-spacing:-.035e
 .hero-role { font-size:15px; margin:0 0 22px; line-height:1.8; }
 .hero-role a { text-decoration:none; border-bottom:1px solid #b9c3b8; font-weight:550; }
 .hero-role .secondary { color:var(--muted); font-size:13px; }
-.bio { max-width:665px; font-size:16px; line-height:1.85; margin:0 0 16px; }
+.bio { max-width:665px; font-size:15.5px; line-height:1.85; margin:0 0 16px; }
 .bio strong { font-weight:550; }
 .bio-secondary { color:var(--muted); font-size:14px; margin:0; max-width:650px; line-height:1.85; }
 .profile { margin:0; padding-top:7px; }
@@ -253,12 +253,12 @@ ul.education-list > li { margin:10px 0; }
 .citation-list { margin:0; padding-left:23px; font-family:Georgia,'Times New Roman',serif; }
 .citation-list > li { padding:0 0 20px 6px; scroll-margin-top:24px; }
 .citation-list > li::marker { color:var(--muted); font-size:14px; }
-.citation-list h3 { margin:0 0 3px; color:#076f70; font-size:16px; line-height:1.4; font-weight:700; }
+.citation-list h3 { margin:0 0 3px; color:#076f70; font-size:15.5px; line-height:1.4; font-weight:700; }
 .citation-list h3 a { color:inherit; text-decoration:none; }
 .citation-list h3 a:hover { text-decoration:underline; }
-.citation-authors { margin:0; color:var(--ink); font-size:15px; line-height:1.5; }
+.citation-authors { margin:0; color:var(--ink); font-size:14.5px; line-height:1.5; }
 .citation-authors strong { color:var(--ink); font-weight:700; }
-.citation-meta { margin:1px 0 0; font-size:15px; line-height:1.4; font-style:italic; }
+.citation-meta { margin:1px 0 0; font-size:14.5px; line-height:1.4; font-style:italic; }
 .citation-venue { color:var(--ink); font-weight:400; }
 .citation-list > li:target { background:#edf2e9; border-radius:2px; }
 .supplement { display:block; padding-top:24px; }
