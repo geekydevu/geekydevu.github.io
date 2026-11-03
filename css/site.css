@@ -218,3 +218,86 @@ summary:hover { color:var(--accent); }
  .paper,.history-row,.education-item { break-inside:avoid; }
  .supplement { display:block; }
 }
+
+/* Compact, static layout based on the published portfolio. */
+html { scroll-padding-top:24px; }
+.hero { padding-top:48px; }
+.bio { max-width:none; }
+.bio a { color:var(--green); }
+.bio-citations { font-size:.84em; white-space:nowrap; }
+.profile-links { margin-top:20px; font-size:13px; }
+.section { padding-top:38px; }
+.section-heading { margin-bottom:20px; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+/* Experience follows the grouped layout in the supplied reference. */
+#experience > .section-heading { border-bottom:1px solid #aaa; padding-bottom:3px; margin-bottom:0; }
+#experience > .section-heading h2 { color:#256fa8; font:700 24px/1.2 Helvetica,Arial,sans-serif; letter-spacing:0; }
+ul.experience-list { margin:0; padding:0; max-width:1040px; font:16px/1.35 Helvetica,Arial,sans-serif; }
+ul.experience-list > li { list-style:none; border-left:3px solid #e5eef7; padding-left:16px; margin:16px 0 18px; line-height:1.35; }
+.experience-company { display:flex; justify-content:space-between; gap:20px; align-items:baseline; margin-bottom:7px; }
+.experience-company > span { color:#536171; font-size:93%; white-space:nowrap; }
+.experience-title { margin-bottom:3px; font-size:22px; font-weight:650; line-height:1.25; color:#224b8d; }
+.experience-title a { color:inherit; text-decoration:none; }
+.experience-title a:hover { text-decoration:underline; }
+.experience-entry { display:grid; grid-template-columns:minmax(230px,.9fr) 150px minmax(320px,1.4fr); gap:14px; align-items:baseline; margin-top:5px; }
+.experience-role { font-weight:600; color:#1f2933; }
+.experience-list:not(.education-list) .experience-role { font-size:15px; font-weight:500; }
+.experience-date { color:#536171; font-size:90%; white-space:nowrap; }
+.experience-detail,.experience-meta { color:#536171; font-size:93%; }
+.experience-detail a { color:inherit; text-underline-offset:3px; }
+.education-subsection { padding-top:13px; }
+.education-subsection > h3 { margin:0 0 10px; padding-bottom:3px; border-bottom:1px solid #aaa; color:#256fa8; font:700 24px/1.2 Helvetica,Arial,sans-serif; letter-spacing:0; }
+ul.education-list > li { margin:10px 0; }
+.education-list .experience-entry { margin-top:0; }
+#publications h2,#patents h2,#service h2 { font-size:32px; }
+.citation-list { margin:0; padding-left:23px; font-family:Georgia,'Times New Roman',serif; }
+.citation-list > li { padding:0 0 20px 6px; scroll-margin-top:24px; }
+.citation-list > li::marker { color:var(--muted); font-size:14px; }
+.citation-list h3 { margin:0 0 3px; color:#076f70; font-size:16px; line-height:1.4; font-weight:700; }
+.citation-list h3 a { color:inherit; text-decoration:none; }
+.citation-list h3 a:hover { text-decoration:underline; }
+.citation-authors { margin:0; color:var(--ink); font-size:15px; line-height:1.5; }
+.citation-authors strong { color:var(--ink); font-weight:700; }
+.citation-meta { margin:1px 0 0; font-size:15px; line-height:1.4; font-style:italic; }
+.citation-venue { color:var(--ink); font-weight:400; }
+.citation-list > li:target { background:#edf2e9; border-radius:2px; }
+.supplement { display:block; padding-top:24px; }
+#service { margin-top:36px; }
+.service-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; }
+.patent-citations { padding-left:20px; margin:0; }
+.patent-citations li { padding:0 0 15px 4px; font-size:15px; line-height:1.65; }
+.patent-citations li::marker { color:var(--muted); font-size:14px; }
+.patent-citations a { color:var(--green); font-size:13px; text-decoration:none; white-space:nowrap; }
+.patent-citations a:hover { text-decoration:underline; }
+.service-block { padding-top:16px; margin-bottom:18px; }
+.service-block h3 { margin:0 0 8px; color:var(--ink); font:600 16px/1.4 var(--sans); text-transform:none; letter-spacing:0; }
+.service-block p { font-size:16px; line-height:1.7; }
+.footer { margin-top:25px; }
+@media (min-width:1300px) { .hero { padding-top:48px; } }
+@media (min-width:701px) and (max-width:850px) {
+ .experience-entry { grid-template-columns:minmax(180px,.9fr) 130px minmax(220px,1.4fr); }
+}
+@media (max-width:700px) {
+ .service-grid { grid-template-columns:1fr; gap:8px; }
+ .experience-company { display:block; }
+ .experience-company > span { display:block; margin-top:2px; }
+ .experience-entry { display:block; margin-top:9px; }
+ .experience-date,.experience-detail { display:block; margin-top:1px; }
+ .education-list .experience-entry { margin-top:0; }
+}
+@media (max-width:600px) {
+ .hero { padding-top:30px; }
+ h1 { font-size:clamp(36px,10vw,44px); min-height:103px; display:flex; align-items:center; margin-bottom:18px; }
+ .profile-links { font-size:12px; margin-top:17px; }
+ .section { padding-top:30px; }
+ .education-subsection { padding-top:12px; }
+ .citation-list { padding-left:20px; }
+ .citation-list > li { padding-left:3px; padding-bottom:20px; }
+ .supplement { padding-top:15px; gap:25px; }
+}
+@media (max-width:359px) {
+ h1 { font-size:36px; padding-right:87px; min-height:90px; }
+}
+@media print {
+ .experience-list > li,.citation-list > li,.patent-citations li { break-inside:avoid; }
+}
