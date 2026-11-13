@@ -249,6 +249,8 @@ ul.experience-list > li { list-style:none; border-left:3px solid #e5eef7; paddin
 .education-subsection > h3 { margin:0 0 10px; padding-bottom:3px; border-bottom:1px solid #aaa; color:#256fa8; font:700 24px/1.2 Helvetica,Arial,sans-serif; letter-spacing:0; }
 ul.education-list > li { margin:10px 0; }
 .education-list .experience-entry { margin-top:0; }
+.education-list .experience-role { grid-column:1 / 3; }
+.education-list .experience-detail { grid-column:3; text-align:left; }
 #publications h2,#patents h2,#service h2 { font-size:32px; }
 .citation-list { margin:0; padding-left:23px; font-family:Georgia,'Times New Roman',serif; }
 .citation-list > li { padding:0 0 20px 6px; scroll-margin-top:24px; }
