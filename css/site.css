@@ -34,7 +34,7 @@ h1 { font:normal clamp(45px,5.9vw,68px)/1.04 var(--serif); letter-spacing:-.035e
 .hero-role a { text-decoration:none; border-bottom:1px solid #b9c3b8; font-weight:550; }
 .hero-role .secondary { color:var(--muted); font-size:13px; }
 .bio { max-width:665px; font-size:15.5px; line-height:1.85; margin:0 0 16px; }
-.bio strong { font-weight:550; }
+.bio strong { font-weight:700; }
 .bio-secondary { color:var(--muted); font-size:14px; margin:0; max-width:650px; line-height:1.85; }
 .profile { margin:0; padding-top:7px; }
 .portrait { display:block; width:230px; height:265px; object-fit:cover; object-position:50% 35%; border-radius:2px; filter:saturate(.8); }
@@ -258,6 +258,9 @@ ul.education-list > li { margin:10px 0; }
 .citation-list h3 { margin:0 0 3px; color:#076f70; font-size:15.5px; line-height:1.4; font-weight:700; }
 .citation-list h3 a { color:inherit; text-decoration:none; }
 .citation-list h3 a:hover { text-decoration:underline; }
+.citation-heading { line-height:1.4; }
+.citation-heading h3 { display:inline; }
+.citation-list .publication-link { margin-left:8px; color:var(--green); white-space:nowrap; font:13px/1.4 var(--sans); }
 .citation-authors { margin:0; color:var(--ink); font-size:14.5px; line-height:1.5; }
 .citation-authors strong { color:var(--ink); font-weight:700; }
 .citation-meta { margin:1px 0 0; font-size:14.5px; line-height:1.4; font-style:italic; }
@@ -302,4 +305,50 @@ ul.education-list > li { margin:10px 0; }
 }
 @media print {
  .experience-list > li,.citation-list > li,.patent-citations li { break-inside:avoid; }
+}
+
+/* Keep the published design, with experience and education side by side. */
+.career-overview { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:46px; align-items:start; }
+.career-overview > section { min-width:0; }
+.career-overview #experience > .career-heading,.career-overview #education > .career-heading { border-bottom:1px solid #aaa; padding-bottom:7px; margin-bottom:20px; }
+.career-overview .career-heading h2 { color:#256fa8; font:700 24px/1.2 Helvetica,Arial,sans-serif; letter-spacing:0; }
+.work-list,.degree-list { list-style:none; padding:0; margin:0; font-family:Helvetica,Arial,sans-serif; }
+.work-item { margin-bottom:23px; }
+.work-item:last-child { margin-bottom:0; }
+.career-brand { display:flex; align-items:center; gap:12px; margin-bottom:10px; min-height:38px; }
+.career-brand h3 { margin:0; color:#224b8d; font-size:19px; font-weight:650; line-height:1.3; }
+.career-brand h3 a { color:inherit; text-decoration:none; }
+.career-brand h3 a:hover { text-decoration:underline; }
+.career-team { margin:2px 0 0; color:#536171; font-size:13px; line-height:1.4; }
+.organization-mark { display:flex; align-items:center; justify-content:center; width:48px; height:38px; flex-shrink:0; }
+.organization-mark img { display:block; width:48px; height:38px; object-fit:contain; }
+.organization-initial { display:grid; place-items:center; flex-shrink:0; width:48px; height:38px; color:#514274; font-size:25px; font-weight:650; }
+.work-role { margin:0 0 12px 60px; }
+.work-role:last-child { margin-bottom:0; }
+.work-role-heading { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.work-role h4 { margin:0; font-size:15px; line-height:1.4; font-weight:550; color:#1f2933; }
+.work-date { color:#536171; font-size:13px; line-height:1.5; flex-shrink:0; }
+.work-role > p { margin:3px 0 0; color:#536171; font-size:14px; line-height:1.5; }
+.degree-item { margin:0 0 26px; }
+.degree-item:last-child { margin-bottom:0; }
+.degree-item .career-brand h3 { font-size:17px; }
+.degree-detail { margin-left:60px; }
+.degree-detail p { margin:0; color:#536171; font-size:14px; line-height:1.6; }
+.degree-detail .degree-gpa { margin-top:3px; font-size:13px; }
+@media (min-width:761px) and (max-width:1000px) {
+ .career-overview { gap:28px; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); }
+ .work-role-heading { display:block; }
+ .work-date { display:block; margin-top:2px; }
+}
+@media (max-width:760px) {
+ .career-overview { grid-template-columns:1fr; gap:30px; }
+}
+@media (max-width:480px) {
+ .work-role-heading { display:block; }
+ .work-date { display:block; margin-top:2px; }
+ .work-role,.degree-detail { margin-left:0; }
+ .career-brand { margin-bottom:9px; }
+}
+@media print {
+ .work-item,.degree-item { break-inside:avoid; }
 }
